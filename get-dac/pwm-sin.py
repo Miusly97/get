@@ -1,10 +1,10 @@
 import pwm_dac as pw
-import signal_gen as sg
+import signal_generator as sg
 import time
 
 amplitude = 3
-signal_frequency = 10
-sampling_frequency = 50
+signal_frequency = 50
+sampling_frequency = 1000
 t=0
 
 

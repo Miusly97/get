@@ -1,0 +1,141 @@
+# b04-504@raspberrypi:~ $ ss -add
+# State    Recv-Q    Send-Q       Local Address:Port         Peer Address:Port    
+# b04-504@raspberrypi:~ $ shh-add -l
+# bash: shh-add: command not found
+# b04-504@raspberrypi:~ $ ssh-add /home/b04-504/.ssh/id_ed25519.pub
+# @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+# @         WARNING: UNPROTECTED PRIVATE KEY FILE!          @
+# @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+# Permissions 0644 for '/home/b04-504/.ssh/id_ed25519.pub' are too open.
+# It is required that your private key files are NOT accessible by others.
+# This private key will be ignored.
+# b04-504@raspberrypi:~ $ git push
+# fatal: not a git repository (or any of the parent directories): .git
+# b04-504@raspberrypi:~ $ ssh-keygen
+# Generating public/private rsa key pair.
+# Enter file in which to save the key (/home/b04-504/.ssh/id_rsa): 
+# Enter passphrase (empty for no passphrase): 
+# Enter same passphrase again: 
+# Your identification has been saved in /home/b04-504/.ssh/id_rsa.
+# Your public key has been saved in /home/b04-504/.ssh/id_rsa.pub.
+# The key fingerprint is:
+# SHA256:qiEcCuRJkMGHeeOGYd3sfR5K3FLR/TUcVMKjzWI+ZZE b04-504@raspberrypi
+# The key's randomart image is:
+# +---[RSA 2048]----+
+# |+o+ o    .o ..+++|
+# |o* = o   . . .E+.|
+# |.o* o o o    +.oo|
+# |+..o . = +  + =. |
+# |.oo   . S .o +   |
+# |.o .   o .  o    |
+# |. o . .      .   |
+# |   . o           |
+# |    .            |
+# +----[SHA256]-----+
+# b04-504@raspberrypi:~ $ ssh add /home/b04-504/.ssh/id_rsa.pub
+# ssh: Could not resolve hostname add: No address associated with hostname
+# b04-504@raspberrypi:~ $ ssh add git@github.com:Miusly97/get.git
+# ssh: Could not resolve hostname add: No address associated with hostname
+# b04-504@raspberrypi:~ $ git log
+# fatal: not a git repository (or any of the parent directories): .git
+# b04-504@raspberrypi:~ $ cd /home/b04-504/get
+# b04-504@raspberrypi:~/get $ git log
+# commit ecbac71f8f737f8a130ccc34a98bb6d7fc14889a (HEAD -> master)
+# Author: Muisly97 <iurin.na@phystech.edu>
+# Date:   Thu Feb 19 20:33:39 2026 +0300
+
+#     второе задани е
+# b04-504@raspberrypi:~/get $ git status
+# On branch master
+# Your branch is based on 'origin/master', but the upstream is gone.
+#   (use "git branch --unset-upstream" to fixup)
+
+# Untracked files:
+#   (use "git add <file>..." to include in what will be committed)
+
+# 	get-dac/
+
+# nothing added to commit but untracked files present (use "git add" to track)
+# b04-504@raspberrypi:~/get $ git add --o
+# error: unknown option `o'
+# usage: git add [<options>] [--] <pathspec>...
+
+#     -n, --dry-run         dry run
+#     -v, --verbose         be verbose
+
+#     -i, --interactive     interactive picking
+#     -p, --patch           select hunks interactively
+#     -e, --edit            edit current diff and apply
+#     -f, --force           allow adding otherwise ignored files
+#     -u, --update          update tracked files
+#     --renormalize         renormalize EOL of tracked files (implies -u)
+#     -N, --intent-to-add   record only the fact that the path will be added later
+#     -A, --all             add changes from all tracked and untracked files
+#     --ignore-removal      ignore paths removed in the working tree (same as --no-all)
+#     --refresh             don't add, only refresh the index
+#     --ignore-errors       just skip files which cannot be added because of errors
+#     --ignore-missing      check if - even missing - files are ignored in dry run
+#     --chmod (+|-)x        override the executable bit of the listed files
+
+# b04-504@raspberrypi:~/get $ git commit 
+# On branch master
+# Your branch is based on 'origin/master', but the upstream is gone.
+#   (use "git branch --unset-upstream" to fixup)
+
+# Untracked files:
+# 	get-dac/
+
+# nothing added to commit but untracked files present
+# b04-504@raspberrypi:~/get $ git log
+# commit ecbac71f8f737f8a130ccc34a98bb6d7fc14889a (HEAD -> master)
+# Author: Muisly97 <iurin.na@phystech.edu>
+# Date:   Thu Feb 19 20:33:39 2026 +0300
+
+#     второе задани е
+# b04-504@raspberrypi:~/get $ git status
+# On branch master
+# Your branch is based on 'origin/master', but the upstream is gone.
+#   (use "git branch --unset-upstream" to fixup)
+
+# Untracked files:
+#   (use "git add <file>..." to include in what will be committed)
+
+# 	get-dac/
+
+# nothing added to commit but untracked files present (use "git add" to track)
+# b04-504@raspberrypi:~/get $ ssh -T git@github.com
+# Hi Miusly97! You've successfully authenticated, but GitHub does not provide shell access.
+# b04-504@raspberrypi:~/get $ git commit -m
+# error: switch `m' requires a value
+# b04-504@raspberrypi:~/get $ git add.
+# git: 'add.' is not a git command. See 'git --help'.
+
+# The most similar command is
+# 	add
+# b04-504@raspberrypi:~/get $ git add .
+# b04-504@raspberrypi:~/get $ git commit -m
+# error: switch `m' requires a value
+# b04-504@raspberrypi:~/get $ git commit -m "коммит"
+# [master 2c17c84] коммит
+#  9 files changed, 224 insertions(+)
+#  create mode 100644 get-dac/8-bit-dac-manual.py
+#  create mode 100644 get-dac/__pycache__/r2r_dac.cpython-37.pyc
+#  create mode 100644 get-dac/jfdgn.py
+#  create mode 100644 get-dac/mcp4725-sin.py
+#  create mode 100644 get-dac/mcp4725_driver.py
+#  create mode 100644 get-dac/pwm-sin.py
+#  create mode 100644 get-dac/pwm_dac.py
+#  create mode 100644 get-dac/r2r-sin.py
+#  create mode 100644 get-dac/r2r_dac.py
+# b04-504@raspberrypi:~/get $ git push
+# Warning: Permanently added the ECDSA host key for IP address '140.82.121.3' to the list of known hosts.
+# Enumerating objects: 24, done.
+# Counting objects: 100% (24/24), done.
+# Delta compression using up to 4 threads
+# Compressing objects: 100% (22/22), done.
+# Writing objects: 100% (24/24), 6.23 KiB | 303.00 KiB/s, done.
+# Total 24 (delta 4), reused 0 (delta 0)
+# remote: Resolving deltas: 100% (4/4), done.
+# To github.com:Miusly97/get.git
+#  * [new branch]      master -> master
+# b04-504@raspberrypi:~/get $ 

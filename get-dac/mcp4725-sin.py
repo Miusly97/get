@@ -1,5 +1,5 @@
 import mcp4725_driver as mc
-import signal_gen as sg
+import signal_generator as sg
 import time
 
 amplitude = 3
